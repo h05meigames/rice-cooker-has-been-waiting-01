@@ -47,11 +47,21 @@
 //   "to check" is authorial explanation, not the machine speaking. v3 cuts
 //   it (101 -> 92 chars); the sentence now ends on the image, "mid-steam",
 //   and the punchline follows at once.
+//
+// REVISED v4 — separate in-session edit after the v3 commit; fixes one more
+// real defect in v3:
+//   Criterion 3 (specific nightly detail) + criterion 5 (precise word):
+//   v3 said "lift my lid" — the generic verb for opening any lid, any time.
+//   The nightly act is narrower than that: the owner opens the lid just a
+//   crack, mid-steam, to peek. "crack" names that exact act (and the steam
+//   seal being broken against the machine's will), while "lift" could be any
+//   opening. One word, 92 -> 93 chars, and the machine's complaint is now
+//   about the precise thing done to it every night.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Seven years, one click, and you still lift my lid mid-steam. Like I'd lie to you about rice.";
+  "Seven years, one click, and you still crack my lid mid-steam. Like I'd lie to you about rice.";
 
 function selfCheck(text) {
   if (typeof text !== "string" || text.trim().length === 0) {
