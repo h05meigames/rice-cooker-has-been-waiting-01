@@ -10,7 +10,7 @@ Waiting to Say](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-bee
 
 ## The entry
 
-> Seven years, one click, and you still lift my lid mid-steam to check. Like I'd lie to you about rice.
+> Seven years, one click, and you still crack my lid mid-steam. Like I'd lie to you about rice.
 
 ## How it works
 
@@ -24,7 +24,7 @@ node main.ts
 ```
 
 See [STRATEGY.md](STRATEGY.md) for how the line was drafted (v1), tested
-against the judge's criteria, and revised (v2).
+against the judge's criteria, and revised (v2, then rebuilt v3–v4).
 
 ## Referral
 
